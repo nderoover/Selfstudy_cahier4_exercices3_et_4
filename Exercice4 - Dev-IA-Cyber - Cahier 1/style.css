@@ -228,6 +228,46 @@ img {
   margin-bottom: 2rem;
 }
 
+.mission-filter {
+  display: grid;
+  grid-template-columns: minmax(180px, 320px) 1fr;
+  gap: 0.75rem 1rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.mission-filter label {
+  grid-column: 1 / -1;
+  color: var(--green-900);
+  font-weight: 700;
+}
+
+.mission-filter input {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid rgba(36, 95, 73, 0.22);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--white);
+}
+
+.mission-filter input:focus-visible {
+  outline: 3px solid rgba(244, 166, 77, 0.45);
+  border-color: var(--orange-600);
+}
+
+#mission-count {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.feature-card[hidden] {
+  display: none;
+}
+
 .section-heading h2,
 .two-column h2 {
   margin: 0;
@@ -362,6 +402,10 @@ img {
   .two-column,
   .stats-grid,
   .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-filter {
     grid-template-columns: 1fr;
   }
 
