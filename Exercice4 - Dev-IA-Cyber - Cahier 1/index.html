@@ -80,8 +80,19 @@
             <h2>Une dynamique concrète au service des quartiers</h2>
           </div>
 
-          <div class="card-grid">
-            <article class="feature-card">
+          <div class="mission-filter">
+            <label for="mission-search">Filtrer les missions</label>
+            <input
+              id="mission-search"
+              type="search"
+              placeholder="Exemple : réparer, former..."
+              autocomplete="off"
+            />
+            <p id="mission-count" aria-live="polite">3 missions affichées</p>
+          </div>
+
+          <div class="card-grid" id="mission-list">
+            <article class="feature-card" data-keywords="réparer restaurer pneus freins sécurité">
               <div class="icon">🔧</div>
               <h3>Réparer</h3>
               <p>
@@ -90,7 +101,7 @@
               </p>
             </article>
 
-            <article class="feature-card">
+            <article class="feature-card" data-keywords="redistribuer vendre vélos prix abordable mobilité">
               <div class="icon">🚲</div>
               <h3>Redistribuer</h3>
               <p>
@@ -99,7 +110,7 @@
               </p>
             </article>
 
-            <article class="feature-card">
+            <article class="feature-card" data-keywords="former apprendre atelier entretien apprendre partager">
               <div class="icon">🎓</div>
               <h3>Former</h3>
               <p>
